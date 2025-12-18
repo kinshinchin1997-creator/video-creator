@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #121315;
+  --foreground: #f6f6f7;
+}
+
+* { box-sizing: border-box; padding: 0; margin: 0; }
+
+.bg-mesh-gradient {
+  background: 
+    radial-gradient(at 40% 20%, rgba(124, 84, 248, 0.15) 0px, transparent 50%),
+    radial-gradient(at 80% 0%, rgba(243, 148, 50, 0.15) 0px, transparent 50%),
+    #121315;
+}
+
+.card {
+  @apply bg-dark-900/80 rounded-2xl border border-dark-700/50 p-6;
+}
+
+.btn-primary {
+  @apply bg-gradient-to-r from-primary-500 to-primary-600 text-white font-medium px-6 py-3 rounded-xl 
+         hover:from-primary-600 hover:to-primary-700 transition-all duration-300;
+}
+
+.btn-secondary {
+  @apply bg-dark-800 text-white font-medium px-6 py-3 rounded-xl 
+         hover:bg-dark-700 transition-all duration-300 border border-dark-600;
+}
+
+.input {
+  @apply w-full bg-dark-800 border border-dark-600 rounded-xl px-4 py-3 
+         text-white placeholder-dark-400 focus:outline-none focus:border-primary-500;
+}
+
